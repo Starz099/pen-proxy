@@ -1,0 +1,24 @@
+{
+  "name": "Pen Proxy",
+  "workspaceFolder": "/workspaces/pen-proxy",
+  "workspaceMount": "source=${localWorkspaceFolder},target=/workspaces/pen-proxy,type=bind,consistency=cached",
+  "build": {
+    "dockerfile": "Dockerfile",
+    "context": ".."
+  },
+  "customizations": {
+    "vscode": {
+      "settings": {
+        "editor.formatOnSave": true
+      },
+      "extensions": ["dbaeumer.vscode-eslint", "esbenp.prettier-vscode"]
+    }
+  },
+  "forwardPorts": [3000],
+  "postCreateCommand": "corepack enable && pnpm install --ignore-scripts",
+  "postStartCommand": "rm -rf .next",
+  "containerEnv": {
+    "NEXT_TELEMETRY_DISABLED": "1"
+  },
+  "remoteUser": "node"
+}
