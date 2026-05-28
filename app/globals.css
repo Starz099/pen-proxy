@@ -1,6 +1,47 @@
 @import "tailwindcss";
 
+@font-face {
+  font-family: "Dream Only";
+  src: url("/fonts/Dream-Only.ttf") format("truetype");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Lefty";
+  src: url("/fonts/Lefty.woff") format("woff");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Signerica Fat";
+  src: url("/fonts/Signerica-Fat.ttf") format("truetype");
+  font-display: swap;
+}
+
 :root {
   --background: #ffffff;
   --foreground: #171717;
+}
+
+html,
+body {
+  min-height: 100%;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: "Dream Only", serif;
+}
+
+.font-dream-only {
+  font-family: "Dream Only", serif;
+}
+
+.font-lefty {
+  font-family: "Lefty", cursive;
+}
+
+.font-signerica-fat {
+  font-family: "Signerica Fat", serif;
 }
